@@ -1,7 +1,5 @@
 <img src="assets/landing-hud.svg" width="100%" alt="Booster landing telemetry">
 
-# Lucas Bateson
-
 Software developer in Trondheim. Two years at NAV IT on Norway's public pension
 calculator, trade certificate in IT development, now in the preparatory engineering
 year at NTNU, heading into Cybernetics and Robotics. On the side I write Rust,
